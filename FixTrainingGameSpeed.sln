@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FixTrainingGameSpeed", "FixTrainingGameSpeed\FixTrainingGameSpeed.vcxproj", "{ACCF278D-F0E2-433E-87F1-8A64DAC44279}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ACCF278D-F0E2-433E-87F1-8A64DAC44279}.Release|x64.ActiveCfg = Release|x64
+		{ACCF278D-F0E2-433E-87F1-8A64DAC44279}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C336A401-5F84-45D9-8379-2B362BC24162}
+	EndGlobalSection
+EndGlobal
