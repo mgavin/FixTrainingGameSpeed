@@ -15,7 +15,7 @@ void FixTrainingGameSpeed::onLoad() {
       // initialize things
       HookedEvents::gameWrapper = gameWrapper;
       log::set_cvarmanager(cvarManager);
-      log::set_loglevel(log::LOGLEVEL::OFF);
+      log::set_loglevel(log::LOGLEVEL::INFO);
 
       CVarManager::instance().set_cvar_prefix("ftgs_");
       CVarManager::instance().set_cvarmanager(cvarManager);
@@ -56,9 +56,8 @@ void FixTrainingGameSpeed::enable_plugin() {
                   */
                   struct p_ {
                         struct {
-                              unsigned char _[0xE4];
+                              unsigned char _[0xEC];
                               float         t;
-                              unsigned char __[0x80];
                         } * p;
                   } * p = reinterpret_cast<p_ *>(params);
                   if (p == nullptr) { return; }
@@ -88,13 +87,11 @@ void FixTrainingGameSpeed::enable_plugin() {
             "Function TAGame.GFxData_Settings_TA.GetTrainingGameSpeed",
             [this](ActorWrapper unused, void * params, std::string eventName) {
                   struct m_ {
-                        unsigned char _[0x218];
+                        unsigned char _[0x260];
                         struct {
-                              unsigned char _[0xE4];
+                              unsigned char _[0xEC];
                               float         t;  // 0x00E4 (0x0004) [0x0008000000000000]
-                              unsigned char __[0x80];
-                        } *           mm;
-                        unsigned char __[0x108];
+                        } * mm;
                   } * m = reinterpret_cast<m_ *>(unused.memory_address);
                   if (m == nullptr) { return; }
                   if (m->mm == nullptr) { return; }
